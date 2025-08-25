@@ -1,0 +1,11 @@
+.trending-movies-conatiner{
+    display: flex;
+    justify-content: center;
+    background-color: black;
+}
+.trending-now-container{
+    width:70vw;
+    color:white;
+    font-family: 'Courier New', Courier, monospace;
+    margin-top:4em;
+}

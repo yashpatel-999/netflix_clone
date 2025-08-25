@@ -1,0 +1,11 @@
+.originals-movies-conatiner{
+    display: flex;
+    justify-content: center;
+    background-color: black;
+}
+.originals-now-container{
+    width:70vw;
+    color:white;
+    font-family: 'Courier New', Courier, monospace;
+    margin-top:4em;
+}

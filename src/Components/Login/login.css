@@ -1,0 +1,77 @@
+.userDetails{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    margin:1em;
+}
+.login-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height:100%;
+    width:25vw;
+}
+.logo-login{
+    height: 2em;
+    align-self:start;
+    justify-content: flex-start;
+}
+.login{
+    background-image: url("https://res.cloudinary.com/dkbwvxds2/image/upload/v1747736192/netfilx_1_1_xc10n1.png");
+    background-size: cover;
+    height:100vh;
+    color:white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial;
+}
+.login-form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial;
+    font-size: 1em;
+    background-color: rgba(0, 0, 0, 0.75);
+    width:100%;
+    padding:2em;
+}
+.userDetails input{
+    background-color: #333333;
+    border-width:0px;
+    align-self:stretch;
+    padding:0.7em;
+    color:white;
+    font-family: Arial;
+    border-radius: 0.2em;
+}
+.login-btn{
+    align-self:stretch;
+    padding:0.7em;
+    background-color: #E50914;
+    border-radius: 0.2em;
+    border-width:0px;
+    color:white;
+    font-family: Arial;
+    margin:1em;
+}
+.logo-login{
+    align-self: start;
+    margin:2.5em;
+}
+.login-form-inner{
+    width:100%;
+    display: flex;
+    flex-direction: column;
+    justify-items:stretch;
+
+}
+.error-message{
+    color: red;
+    font-size: 0.8em;
+    margin: 0.5em;
+}
